@@ -1,13 +1,24 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>techprakt2026task1</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechPrakt2026Task1 - Трекер завдань</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="todo-container">
+    <h1>Мій Трекер Завдань</h1>
+    
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Введіть нове завдання..." autocomplete="off">
+      <button id="addButton">Додати</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
 </html>
